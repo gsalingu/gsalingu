@@ -16,7 +16,7 @@
 
 ---
 
-## `whoami`
+### `whoami`
 
 ```yaml
 role:        founder, brefwiz
@@ -30,7 +30,7 @@ IT veteran. Cloud platforms are my native tongue. After eleven years at OVHcloud
 
 So here we are.
 
-## `./brefwiz --help`
+### `./brefwiz --help`
 
 > The IT platform for the AI era.
 > No shortcuts. No compromises. Maximum guardrails for minimum off-leash AI agents.
@@ -39,13 +39,13 @@ Agents are getting loose in production. The industry's answer is "vibes + retrie
 
 Serious tools, built for a future where the thing pushing your code didn't go to bed last night.
 
-## Open source — the long thank-you note
+### Open source — paying rent
 
 Open source raised me. Time to pay rent.
 
 Not all of brefwiz will be open — but a healthy slice of the **building blocks** will live in the open at **[github.com/brefwiz](https://github.com/brefwiz)**. Take them. Fork them. File issues. Tell me they're wrong.
 
-## Come hang out
+### Come hang out
 
 The Discord is where bug reports, feature requests, war stories, and "wait, can it do *this*?" all live.
 
