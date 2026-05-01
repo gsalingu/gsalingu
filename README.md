@@ -20,10 +20,10 @@
 
 ```yaml
 role:        founder, brefwiz
-prev:        Oracle (2y) · OVHcloud (11y, helped build OVHcloud US)
-specialty:  cloud platforms — lived in them, broken them, rebuilt them
-mission:    ship infra that lets AI agents move fast without setting the
-            datacenter on fire
+prev:        Oracle (2y) · OVHcloud (11y)
+specialty:   cloud platforms — lived in them, broken them, rebuilt them
+mission:     ship infra that lets AI agents move fast without setting the
+             datacenter on fire
 ```
 
 IT veteran. Cloud platforms are my native tongue. After eleven years at OVHcloud and a Oracle detour, I decided the next platform shift deserved its own company.
