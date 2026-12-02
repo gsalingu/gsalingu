@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://brefwiz.com">
-  <img src="https://avatars.githubusercontent.com/u/211052809?v=4" alt="brefwiz" width="140" height="140" />
+  <img src="https://avatars.githubusercontent.com/u/211052809?s=200&v=4" alt="brefwiz" width="140" height="140" />
 </a>
 
 # Grégoire Salingue
