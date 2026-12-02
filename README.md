@@ -9,6 +9,8 @@
 **Building the IT platform for the AI era.**
 
 [![brefwiz.com](https://img.shields.io/badge/brefwiz.com-0b0b0b?style=for-the-badge&logo=internetexplorer&logoColor=white)](https://brefwiz.com)
+[![quorumauth.com - One identity platform for humans, workloads, and AI agents](https://img.shields.io/badge/quorumauth.com-0b0b0b?style=for-the-badge&logo=internetexplorer&logoColor=white)](https://quorumauth.com)
+[![itinerwiz.com - Run your business, not your spreadsheets](https://img.shields.io/badge/quorumauth.com-0b0b0b?style=for-the-badge&logo=internetexplorer&logoColor=white)](https://quorumauth.com)
 [![GitHub org](https://img.shields.io/badge/github.com%2Fbrefwiz-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/brefwiz)
 <a href="https://discord.gg/Qf4Wnm5Xd"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
 
